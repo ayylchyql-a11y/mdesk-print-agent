@@ -1,0 +1,9 @@
+{
+  "version": "0.1.7",
+  "url": "https://raw.githubusercontent.com/ayylchyql-a11y/mdesk-print-agent/main/esp32/mdesk-bridge-0.1.7.bin",
+  "sha256": "e50138d9042aea1dd8bb607a9e8674c0d356c0c90c9a46771659e463031e3e09",
+  "source": "ec75f29d",
+  "only": [
+    "tenant_mumi"
+  ]
+}
